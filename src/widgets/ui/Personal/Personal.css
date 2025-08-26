@@ -1,0 +1,49 @@
+.personal-account {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  width: 100%;
+  height: auto;
+
+
+  padding: 34px 40px;
+}
+
+.personal-account--content {
+  width: 100%;
+  padding: 0 47px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+}
+
+.personal-account--header {
+  display: flex;
+  justify-content: space-between;
+  /* flex-direction: column; */
+  align-items: center;
+}
+
+.personal-account--header h2 {
+  font-family: var(--second-family);
+  font-weight: 500;
+  font-size: 24px;
+  color: #fff;
+}
+
+.personal-account--header .logo-user {
+  width: 45px;
+  height: 45px;
+  border-radius: 100%;
+  background-color: #fff;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: var(--second-family);
+  font-weight: 300;
+  font-size: 13px;
+  color: #000;
+}

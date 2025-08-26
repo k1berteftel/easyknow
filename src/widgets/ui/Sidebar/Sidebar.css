@@ -1,0 +1,56 @@
+.sidebar {
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar .logo {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 10px;
+}
+
+.sidebar .logo img {}
+
+.sidebar .sidebar--list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding-right: 25px;
+  padding-top: 50px;
+}
+
+.sidebar .sidebar--item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border-radius: 5px;
+  transition: all 0.3s ease-in-out;
+  width: 210px;
+}
+
+.sidebar .sidebar--item:nth-child(2) {
+  border-bottom: none;
+}
+
+.sidebar .sidebar--item:hover span {
+  /* background-color: #fff; */
+  color: #cbcbcb;
+}
+
+.sidebar .sidebar--item a {
+  display: flex;
+  align-items: center;
+  /* justify-content: space-between; */
+  gap: 20px;
+  text-decoration: none;
+  color: #fff;
+}
+
+.sidebar .sidebar--item a img {
+  width: 20px;
+}
+
+.sidebar .sidebar--item a span {
+  font-family: var(--second-family);
+  font-weight: 500;
+  font-size: 20px;
+  color: #fff;
+}

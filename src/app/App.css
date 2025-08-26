@@ -1,0 +1,18 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #3c3c3c;
+}
+
+button {
+  cursor: pointer;
+}
+
+main {
+background: #60446D;
+background: linear-gradient(130deg, rgba(96, 68, 109, 1) 0%, rgba(60, 60, 60, 1) 14%, rgba(60, 60, 60, 1) 66%, rgba(96, 68, 109, 1) 100%);
+}

@@ -1,0 +1,100 @@
+.schedule {
+  width: 100%;
+  background: linear-gradient(58deg, rgba(100, 103, 231, 0.2) 0%, rgba(143, 93, 227, 0.5) 99.5%);
+  border-radius: 10px;
+  padding: 10px 20px;
+}
+
+.schedule table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.schedule table thead tr {
+  font-family: var(--second-family);
+  font-weight: 500;
+  font-size: 16px;
+  color: #fff;
+}
+
+/* Убираем бордеры у 1-й, 2-й и последней th */
+.schedule table thead th:first-child,
+.schedule table thead th:nth-child(2),
+.schedule table thead th:last-child {
+  border-left: none;
+  border-right: none;
+}
+
+/* Остальные th — с бордерами и размерами */
+.schedule table thead th:not(:first-child):not(:nth-child(2)):not(:last-child) {
+  width: 130px;
+  padding: 0 10px;
+  border-left: 1px solid #fff;
+  border-right: 1px solid #fff;
+}
+
+/* Все th, кроме первой — получают ширину (это из оригинала) */
+.schedule table thead th:not(:first-child) {
+  width: 130px;
+  padding: 0 10px;
+}
+
+tbody tr td {
+  height: 20px;
+}
+
+/* Убираем бордеры у 1-й, 2-й и последней td */
+tbody tr td:first-child,
+tbody tr td:nth-child(2),
+tbody tr td:last-child {
+  border-left: none;
+  border-right: none;
+}
+
+/* Только СРЕДНИЕ td (не 1-я, не 2-я, не последняя) — с бордерами */
+tbody tr td:not(:first-child):not(:nth-child(2)):not(:last-child) {
+  font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.7);
+  padding: 5px 0;
+  border-left: 1px solid #fff;
+  border-right: 1px solid #fff;
+}
+
+/* Все td, кроме первой — получают текстовые стили (как в оригинале) */
+tbody tr td:not(:first-child) {
+  font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.7);
+  padding: 5px 0;
+}
+
+/* Убираем border-right у последнего, чтобы не дублировался */
+/* и не навешиваем бордер на вторую колонку */
+tbody tr td:not(:last-child) {
+  font-family: var(--second-family); /* дублируется, но чтобы не сломать — оставим */
+  font-weight: 400;
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.7);
+  /* УДАЛЯЕМ border-right здесь, потому что он ЛОМАЕТ логику! */
+  /* border-right: 1px solid #fff; ← УБРАТЬ! */
+}
+
+/* Стили для событий */
+tbody tr td .event--wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+tbody tr td .event {
+  border-radius: 7px;
+  width: 80px;
+  height: 19px;
+  background: #d9d9d9;
+  position: relative;
+  top: 10px;
+}

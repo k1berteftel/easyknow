@@ -1,0 +1,153 @@
+.cabinet--info {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+
+}
+
+.cabinet--info .plan,
+.cabinet--info .balance,
+.cabinet--info .kpt,
+.cabinet--info .work,
+.cabinet--info .balance-student {
+  background: linear-gradient(58deg, rgba(100, 103, 231, 0.2) 0%, rgba(143, 93, 227, 0.5) 99.5%);
+  border-radius: 10px;
+  padding: 10px 20px;
+  height: 151px;
+}
+
+.cabinet--info .plan {
+  max-width: 205px;
+  width: 100%;
+
+}
+
+.cabinet--info .plan .date {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.cabinet--info .plan .date span {
+  font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 16px;
+  color: #fff;
+}
+
+.cabinet--info .plan .date h3,
+.cabinet--info .balance h3,
+.cabinet--info .kpt h3,
+.cabinet--info .work h3,
+.cabinet--info .balance-student h3,
+.cabinet--info .statistics .plan-lessons h3,
+.cabinet--info .statistics .increase-stdents h3,
+.cabinet--info .statistics .total-active-students h3,
+.cabinet--info .statistics .total-active-teacher h3,
+.cabinet--info .kpi-admin h3 {
+  font-family: var(--second-family);
+  font-weight: 500;
+  font-size: 20px;
+  color: #fff;
+}
+
+.cabinet--info .balance,
+.cabinet--info .kpt {
+  max-width: 290px;
+  width: 100%;
+}
+
+.cabinet--info .work {
+  max-width: 290px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cabinet--info .work .date {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cabinet--info .work .date span {
+  font-family: var(--second-family);
+  font-weight: 500;
+  font-size: 24px;
+  color: #fff;
+}
+
+.cabinet--info .work .date h6 {
+  font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 16px;
+  color: #fff;
+}
+
+.cabinet--info .balance-student {
+  max-width: 590px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.cabinet--info .balance-student .info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.cabinet--info .balance-student .info p {
+  font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 20px;
+  color: #fff;
+}
+
+.cabinet--info .statistics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.cabinet--info .statistics .plan-lessons,
+.cabinet--info .statistics .increase-stdents {
+  border-radius: 10px;
+  padding: 10px 20px;
+  width: 100%;
+  max-width: 248px;
+  height: 128px;
+  background: linear-gradient(58deg, rgba(100, 103, 231, 0.2) 0%, rgba(143, 93, 227, 0.5) 99.5%);
+}
+
+.cabinet--info .statistics .total-active-students,
+.cabinet--info .statistics .total-active-teacher {
+  border-radius: 10px;
+  padding: 10px 20px;
+  max-width: 248px;
+  width: 100%;
+  height: 77px;
+  background: linear-gradient(58deg, rgba(100, 103, 231, 0.2) 0%, rgba(143, 93, 227, 0.5) 99.5%);
+}
+
+.cabinet--info .kpi-admin {
+  border-radius: 10px;
+  padding: 10px 20px;
+  max-width: 248px;
+  width: 100%;
+
+  background: linear-gradient(58deg, rgba(100, 103, 231, 0.2) 0%, rgba(143, 93, 227, 0.5) 99.5%);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cabinet--info .kpi-admin .info p {
+  font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 20px;
+  color: #fff;
+}

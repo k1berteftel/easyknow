@@ -1,0 +1,192 @@
+.modal--wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  /* min-height: 300px; */
+  /* минимальная высота */
+  height: fit-content;
+}
+
+.modal--wrapper .empty {
+  width: 100%;
+  padding-right: 65px;
+  border-right: 1px solid #000;
+
+}
+
+.modal--wrapper .liener {
+  width: 2px;
+  height: 100%;
+
+  background-color: #000;
+}
+
+.modal--wrapper .auth--content {
+  width: 100%;
+  padding: 69px 36px 69px 36px;
+
+}
+
+.modal--wrapper .auth--content .auth--title,
+.registration--title {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 150%;
+  color: #000;
+  padding-bottom: 15px;
+}
+
+
+.modal--wrapper .auth--content form {
+  display: flex;
+  flex-direction: column;
+  gap: 27px;
+}
+
+.modal--wrapper .auth--content form label input[type="text"],
+.modal--wrapper .auth--content form label input[type="password"],
+.modal--wrapper .registration--content form label input[type="text"],
+.modal--wrapper .registration--content form label input[type="password"],
+.modal--wrapper .registration--content form label input[type="tel"],
+.modal--wrapper .registration--content form label select {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  padding-bottom: 7px;
+  border-bottom: 1px solid #000;
+
+  font-family: var(--font-family);
+  font-weight: 300;
+  font-size: 13px;
+  line-height: 150%;
+  color: rgba(0, 0, 0, 0.5);
+
+  text-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+}
+
+
+.modal--wrapper .auth--content form label.checkbox-label,
+.registration--content form .registration--footer .checkbox-label {
+  display: flex;
+  /* justify-content: space-between; */
+  align-items: center;
+  gap: 15px;
+}
+
+.modal--wrapper .auth--content form label.checkbox-label input[type="checkbox"],
+.registration--content form .registration--footer .checkbox-label input[type="checkbox"] {
+  width: 23px;
+  height: 23px;
+}
+
+.modal--wrapper .auth--content form label.checkbox-label span,
+.registration--content form .registration--footer .checkbox-label span {
+  font-family: var(--font-family);
+  font-weight: 300;
+  font-size: 12px;
+  line-height: 150%;
+  color: rgba(0, 0, 0, 0.5);
+
+  text-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+}
+
+.modal--wrapper .auth--content form .auth-btn--wrapper {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  padding-top: 10px;
+}
+
+.modal--wrapper .auth--content form .auth-btn--wrapper .btn-redirect-registration {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0.05em;
+  color: #b652de;
+  background-color: rgba(0, 0, 0, 0);
+  border: 0;
+  outline: 0;
+}
+
+.modal--wrapper .auth--content form .auth-btn--wrapper .btn--login {
+  background: #6035a7;
+  border: 1px solid #3c3c3c;
+  width: 147px;
+  outline: 0;
+  padding: 7px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0.05em;
+  text-align: center;
+  color: #fff;
+}
+
+.registration--content {
+  padding: 33px 40px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 27px;
+}
+
+.registration--content form {
+  display: flex;
+  flex-direction: column;
+  gap: 27px;
+}
+
+.registration--content form .registration--wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 54px;
+
+
+}
+
+.registration--content form .registration--wrapper .registration--left,
+.registration--content form .registration--wrapper .registration--right {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 25px;
+
+  /* justify-content: space-between; */
+
+}
+
+.registration--content form .registration--footer {
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 13px;
+}
+
+
+
+.registration--content form .registration--footer .registration-btn--wrapper .btn--register {
+  border: 1px solid #3c3c3c;
+  width: 316px;
+  background: #6035a7;
+  border: 1px solid #000;
+  outline: 0;
+  padding: 7px 0;
+
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0.05em;
+  text-align: center;
+  color: #fff;
+}

@@ -1,0 +1,22 @@
+.ribbon {
+  width: 100%;
+}
+
+.ribbon--content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 20px 30px;
+  border-radius: 10px;
+  /* height: 100px; */
+  /* background-color: #3c3c3c; */
+  background: linear-gradient(238deg, rgba(143, 93, 227, 0.5) 0%, rgba(100, 103, 231, 0.2) 100%);
+}
+
+.ribbon--content .ribbon--item {
+  border-radius: 7px;
+  width: 50px;
+  height: 50px;
+  background: #d9d9d9;
+}
